@@ -4,6 +4,7 @@ Atividades da disciplina de Computação Gráfica. Todas as cenas foram modelada
 
 | Pasta | Trabalho | Tema |
 |-------|----------|------|
+| [`palhaco`](palhaco) | Exercício | Palhaço com sólidos básicos |
 | [`trabalho1`](trabalho1) | T2a | Reflexão infinita em espelhos paralelos |
 | [`trabalho2`](trabalho2) | T2b | Flor com rotação e escala |
 | [`trabalho3`](trabalho3) | T2c | Abelhas: composição com várias abelhas criadas por `union` |
@@ -12,6 +13,19 @@ Atividades da disciplina de Computação Gráfica. Todas as cenas foram modelada
 | [`trabalho6`](trabalho6) | T2g | Animação da câmera e queda da pétala da rosa |
 
 ---
+
+## Exercício: palhaço
+
+Rosto de palhaço montado só com sólidos básicos do POV-Ray, sobre um piso quadriculado:
+- **cabeça:** esfera branca;
+- **olhos e nariz:** esferas pequenas, pretas e vermelha;
+- **corpo:** caixa laranja (`box`);
+- **gola:** cilindro vermelho (`cylinder`);
+- **chapéu:** cone amarelo (`cone`).
+
+- Código: [`palhaco/palhaco.pov`](palhaco/palhaco.pov)
+
+![Palhaço](palhaco/palhaco.png)
 
 ## T2a: Reflexão infinita em espelhos paralelos
 
