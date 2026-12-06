@@ -70,6 +70,8 @@ Arquivos:
 - Controle da animação: [`trabalho6/trabalho6.ini`](trabalho6/trabalho6.ini)
 - Vídeo: [`trabalho6/trabalho6.mp4`](trabalho6/trabalho6.mp4)
 
+![T2g](trabalho6/trabalho6.gif)
+
 ---
 
 ## Como renderizar
